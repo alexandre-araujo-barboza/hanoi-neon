@@ -1,3 +1,7 @@
+#File Exceptions
+scores.json
+build_hanoi.bat
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -24,6 +28,8 @@ share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+*.exe
+
 MANIFEST
 
 # PyInstaller
