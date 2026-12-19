@@ -23,10 +23,11 @@ The rules are simple, yet the strategy runs deep:
 * **Pure Brain Training:** Sharpen your spatial reasoning, pattern recognition, and forward-planning skills at your own pace.
 * **Clean & Responsive Interface:** Smooth disk movement designed to keep you completely immersed in the puzzle.
 
+## Signature
+
+* **Free code signing provided by SignPath.io, certificate by SignPath Foundation.
+
 ---
 
 *Can you solve the 10-disk tower without a single wasted move? Jump in and put your mind to the test!*
 
----
-
-Free code signing provided by SignPath.io, certificate by SignPath Foundation.
