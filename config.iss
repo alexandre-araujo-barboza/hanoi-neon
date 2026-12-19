@@ -40,9 +40,6 @@ VersionInfoVersion=1.0.0.0
 VersionInfoCompany={#MyAppPublisher}
 VersionInfoDescription=HANOI // NEON Installer
 
-[Languages]
-Name: "english"; MessagesFile: "compiler:Languages\English.isl"
-
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 Name: "launchprogram"; Description: "Launch HANOI // NEON"; Flags: unchecked
