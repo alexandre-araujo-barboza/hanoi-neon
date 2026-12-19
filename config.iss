@@ -52,6 +52,9 @@ Source: "dist\HanoiNeon\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdir
 Name: "{autoprograms}\Hanoi Neon"; Filename: "{app}\{#MyAppExeName}"
 Name: "{autodesktop}\Hanoi Neon"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
 
+[Dirs]
+Name: "{app}\lib"; Permissions: users-modify
+
 [Code]
 procedure CurStepChanged(CurStep: TSetupStep);
 var
