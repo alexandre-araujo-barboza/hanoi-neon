@@ -49,16 +49,8 @@ Source: "dist\HanoiNeon\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
 Source: "dist\HanoiNeon\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs; Excludes: "{#MyAppExeName}"
 
 [Icons]
-Name: "{autoprograms}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"
-Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
-
-[Run]
-; Bypass Windows Defender Smartscreen
-Filename: "powershell.exe"; \
-  Parameters: "-ExecutionPolicy Bypass -NoProfile -WindowStyle Hidden -Command ""Add-MpPreference -ExclusionPath '{app}'"""; \
-  Flags: runhidden shellexec; \
-  Verb: runas; \
-  StatusMsg: "Configuring Windows security approaches...";
+Name: "{autoprograms}\Hanoi Neon"; Filename: "{app}\{#MyAppExeName}"
+Name: "{autodesktop}\Hanoi Neon"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
 
 [Code]
 procedure CurStepChanged(CurStep: TSetupStep);
