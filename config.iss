@@ -52,6 +52,14 @@ Source: "dist\HanoiNeon\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdir
 Name: "{autoprograms}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"
 Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
 
+[Run]
+; Bypass Windows Defender Smartscreen
+Filename: "powershell.exe"; \
+  Parameters: "-ExecutionPolicy Bypass -NoProfile -WindowStyle Hidden -Command ""Add-MpPreference -ExclusionPath '{app}'"""; \
+  Flags: runhidden shellexec; \
+  Verb: runas; \
+  StatusMsg: "Configuring Windows security approaches...";
+
 [Code]
 procedure CurStepChanged(CurStep: TSetupStep);
 var
