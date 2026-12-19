@@ -25,7 +25,7 @@ The rules are simple, yet the strategy runs deep:
 
 ## Signature
 
-* **Free code signing provided by SignPath.io, certificate by SignPath Foundation.
+Free code signing provided by SignPath.io, certificate by SignPath Foundation.
 
 ---
 
