@@ -1,16 +1,18 @@
 ; Script de instalação do HANOI // NEON
 
 #define MyAppName "HANOI // NEON"
-#define MyAppVersion "1.0.2"
+#define MyAppVersion "1.0.0"
 #define MyAppPublisher "Alexandre A. Barbosa"
 #define MyAppExeName "HanoiNeon.exe"
-#define MyAppFullName "HANOI // NEON 1.0.2"
+#define MyAppFullName "HANOI // NEON 1.0.0"
 
 [Setup]
 #ifdef USE_LOCAL_SIGN
-SignTool=MsSign
+SignTool=NeonSign
 SignedUninstaller=yes
 #endif
+
+LicenseFile=LICENSE
 
 AppId={{047C5A40-6AC4-42DA-83C8-71E3E8A55A7F}
 AppName={#MyAppName}
@@ -36,7 +38,7 @@ WizardStyle=modern dark
 
 SetupIconFile=hanoi.ico
 
-VersionInfoVersion=1.0.2.0
+VersionInfoVersion=1.0.0.0
 VersionInfoCompany={#MyAppPublisher}
 VersionInfoDescription=HANOI // NEON Installer
 
@@ -45,7 +47,7 @@ Name: "english"; MessagesFile: "compiler:Languages\English.isl"
 
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
-Name: "launchprogram"; Description: "Executar o HANOI // NEON"; Flags: unchecked
+Name: "launchprogram"; Description: "Launch HANOI // NEON"; Flags: unchecked
 
 [Files]
 #ifdef USE_LOCAL_SIGN
