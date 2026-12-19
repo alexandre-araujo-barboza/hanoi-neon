@@ -1,6 +1,7 @@
 #File Exceptions
 scores.json
 build_hanoi.bat
+certificado.pfx
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
