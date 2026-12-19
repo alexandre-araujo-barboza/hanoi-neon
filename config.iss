@@ -7,10 +7,8 @@
 #define MyAppFullName "HANOI // NEON 1.0.0"
 
 [Setup]
-#ifdef USE_LOCAL_SIGN
 SignTool=NeonSign
 SignedUninstaller=yes
-#endif
 
 LicenseFile=LICENSE
 
@@ -50,14 +48,10 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 Name: "launchprogram"; Description: "Launch HANOI // NEON"; Flags: unchecked
 
 [Files]
-#ifdef USE_LOCAL_SIGN
 Source: "dist\HanoiNeon\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion sign
-#else
-Source: "dist\HanoiNeon\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
-#endif
 Source: "dist\HanoiNeon\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs; Excludes: "{#MyAppExeName}"
 
-[Icons]
+[Icons]S
 Name: "{autoprograms}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"
 Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
 
