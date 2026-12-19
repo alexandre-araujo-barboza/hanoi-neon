@@ -1,0 +1,42 @@
+
+name: Build HANOI NEON
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install PySide6 PyInstaller
+
+      - name: Build executable
+        run: |
+          pyinstaller --clean --noconfirm HanoiNeon.spec
+
+      - name: Install Inno Setup
+        run: |
+          choco install innosetup --yes --no-progress
+
+      - name: Build installer
+        run: |
+          ISCC.exe "config.iss"
+
+      - name: Upload installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: HANOI-NEON-Installer
+          path: output/HanoiNeon_Installer_1.0.0.exe
+          if-no-files-found: error
