@@ -26,3 +26,7 @@ The rules are simple, yet the strategy runs deep:
 ---
 
 *Can you solve the 10-disk tower without a single wasted move? Jump in and put your mind to the test!*
+
+---
+
+Free code signing provided by SignPath.io, certificate by SignPath Foundation.
